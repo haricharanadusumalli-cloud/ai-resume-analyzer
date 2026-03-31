@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>AI Resume Analyzer</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+<div class="glass-container">
+    <h1>🚀 AI Resume Analyzer</h1>
+
+    <div class="drop-zone" id="dropZone">
+        <p>📂 Drag & Drop Resume or Click</p>
+        <input type="file" id="file" hidden>
+    </div>
+
+    <textarea id="jd" placeholder="Paste Job Description..."></textarea>
+
+    <button onclick="analyze()">Analyze</button>
+
+    <div id="result" class="hidden">
+        <div class="score-card">
+            <canvas id="scoreChart"></canvas>
+        </div>
+
+        <div class="chart-card">
+            <canvas id="skillsChart"></canvas>
+        </div>
+
+        <div class="feedback-card">
+            <h3>Suggestions</h3>
+            <ul id="feedback"></ul>
+        </div>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
